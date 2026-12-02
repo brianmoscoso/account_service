@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/account"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+       "customerName":"Test",
+       "customerMobile":"09081234567",
+       "customerEmail":"test12345@gmail.com",
+       "address1":"test",
+       "address2":"test",
+       "accountType":"S"
+    }
+order: 1000
